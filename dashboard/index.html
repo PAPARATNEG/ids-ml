@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>IDS · Network Workbench</title>
+  <link rel="stylesheet" href="/assets/dashboard.css">
+  <script src="/assets/dashboard.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <section class="heading" aria-labelledby="page-title">
+      <div class="heading-text">
+        <h1 id="page-title">Сводка прогона</h1>
+        <p id="run-description" class="run-description"></p>
+      </div>
+      <div class="run-controls">
+        <label class="field run-field" for="run-select">
+          Прогон
+          <select id="run-select" aria-label="Прогон IDS"><option value="">Последний прогон</option></select>
+        </label>
+        <div class="refresh-controls">
+          <label class="toggle"><input id="auto-refresh" type="checkbox" checked>Автообновление</label>
+          <button id="refresh" class="button refresh-button" type="button"><span aria-hidden="true">↻</span>Обновить</button>
+        </div>
+      </div>
+    </section>
+
+    <p id="loading" class="message" role="status">Загрузка прогонов…</p>
+    <section id="connection-error" class="message error" role="alert" hidden></section>
+    <section id="no-runs" class="message" hidden>Запустите IDS или добавьте сохранённые результаты в каталог прогонов.</section>
+    <div id="run-content" hidden>
+      <section id="run-error" class="message error" role="status" hidden></section>
+      <section class="metrics" aria-label="Показатели прогона">
+        <article class="metric packet-metric">
+          <h2>Пакеты</h2>
+          <p id="packets" class="metric-value">—</p>
+          <p id="packets-detail" class="metric-detail"></p>
+        </article>
+        <article class="metric flow-metric">
+          <h2>Выгружено потоков</h2>
+          <p id="flows" class="metric-value">—</p>
+          <p id="flows-detail" class="metric-detail"></p>
+        </article>
+        <article class="metric alert-metric">
+          <h2>Тревоги</h2>
+          <p id="alert-count" class="metric-value">—</p>
+          <p id="alert-detail" class="metric-detail"></p>
+        </article>
+        <article class="metric delay-metric">
+          <h2>Макс. задержка</h2>
+          <p id="delay" class="metric-value">—</p>
+          <p id="delay-detail" class="metric-detail"></p>
+        </article>
+      </section>
+
+      <div class="analysis-grid">
+        <section class="panel activity" aria-labelledby="activity-title">
+          <div class="section-header activity-header">
+            <div>
+              <h2 id="activity-title">Активность</h2>
+              <p id="activity-description" class="secondary"></p>
+            </div>
+            <div class="legend" aria-label="Ряды графика">
+              <span id="legend-classified"><i class="swatch classified"></i>Оценено</span>
+              <span><i class="swatch alert"></i>Тревоги</span>
+            </div>
+          </div>
+          <div id="chart-area" class="chart-area">
+            <canvas id="activity-chart" role="img" aria-label="Активность IDS" aria-describedby="activity-description"></canvas>
+            <p id="chart-empty" class="chart-empty" hidden>Для графика пока нет данных.</p>
+            <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+          </div>
+        </section>
+
+        <section class="panel processing" aria-labelledby="processing-title">
+          <div class="section-header"><h2 id="processing-title">Обработка</h2></div>
+          <dl class="processing-list">
+            <div><dt>Фрагменты</dt><dd id="fragments">—</dd></div>
+            <div><dt>Макс. ожидание в очереди</dt><dd id="queue-time">—</dd></div>
+            <div><dt>Макс. обработка фрагмента</dt><dd id="processing-time">—</dd></div>
+            <div><dt>Пакетов отброшено при разборе</dt><dd id="discarded">—</dd></div>
+            <div><dt>Длительность прогона</dt><dd id="elapsed">—</dd></div>
+          </dl>
+        </section>
+      </div>
+
+      <section class="panel journal" aria-labelledby="journal-title">
+        <div class="section-header journal-heading">
+          <div>
+            <h2 id="journal-title">Журнал тревог</h2>
+            <p id="journal-count" class="secondary" aria-live="polite"></p>
+          </div>
+          <form id="filters" class="filters">
+            <label class="field" for="address">IP-адрес
+              <input id="address" type="search" maxlength="128" spellcheck="false" placeholder="Источник или назначение">
+            </label>
+            <label class="field port-field" for="port">Порт
+              <input id="port" type="number" min="0" max="65535" step="1" placeholder="Любой">
+            </label>
+            <label class="field detector-field" for="detector">Детектор
+              <select id="detector"><option value="">Все детекторы</option></select>
+            </label>
+            <button type="reset" class="button reset">Сбросить</button>
+          </form>
+        </div>
+        <div id="alert-table-wrap" class="table-wrap" tabindex="0" role="region" aria-label="Таблица тревог">
+          <table aria-labelledby="journal-title">
+            <colgroup><col class="col-time"><col class="col-endpoint"><col class="col-endpoint">
+              <col class="col-protocol"><col><col class="col-duration"></colgroup>
+            <thead>
+              <tr><th scope="col">Время</th><th scope="col">Источник</th><th scope="col">Назначение</th>
+                  <th scope="col">Протокол</th><th scope="col">Детекторы</th><th scope="col" class="duration-cell">Задержка</th></tr>
+            </thead>
+            <tbody id="alert-rows"></tbody>
+          </table>
+          <div id="alert-empty" class="table-empty" hidden></div>
+        </div>
+        <div class="pagination">
+          <span id="page-info" aria-live="polite"></span>
+          <div><button id="prev-page" class="button" type="button" disabled><span class="arrow left" aria-hidden="true"></span>Назад</button>
+               <button id="next-page" class="button" type="button" disabled>Далее<span class="arrow right" aria-hidden="true"></span></button></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="statusbar" aria-label="Состояние мониторинга">
+    <div class="statusbar-inner">
+      <span class="statusbar-mode" id="footer-source">Нет данных</span>
+      <span><span>Пакеты</span> <strong id="footer-packets">—</strong></span>
+      <span><span>Потоки</span> <strong id="footer-flows">—</strong></span>
+      <span id="footer-interface-item" hidden><span>Интерфейс</span> <strong id="footer-interface"></strong></span>
+      <span id="footer-queue-item" hidden><span>Макс. ожидание в очереди</span> <strong id="footer-queue"></strong></span>
+    </div>
+  </footer>
+</body>
+</html>

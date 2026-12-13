@@ -1,0 +1,11 @@
+[
+  {"capture": "05", "family": "Virut", "split": "development"},
+  {"capture": "06", "family": "Menti", "split": "development"},
+  {"capture": "07", "family": "Sogou", "split": "development"},
+  {"capture": "08", "family": "Murlo", "split": "development"},
+  {"capture": "11", "family": "Rbot", "split": "development"},
+  {"capture": "12", "family": "NSIS.ay", "split": "development"},
+  {"capture": "13", "family": "Virut", "split": "development", "url": "https://mcfp.felk.cvut.cz/publicDatasets/CTU-Malware-Capture-Botnet-54/detailed-bidirectional-flow-labels/capture20110815-3.binetflow"},
+  {"capture": "02", "family": "Neris", "split": "holdout", "url": "https://mcfp.felk.cvut.cz/publicDatasets/CTU-Malware-Capture-Botnet-43/detailed-bidirectional-flow-labels/capture20110811.binetflow"},
+  {"capture": "09", "family": "Neris", "split": "holdout", "url": "https://mcfp.felk.cvut.cz/publicDatasets/CTU-Malware-Capture-Botnet-50/detailed-bidirectional-flow-labels/capture20110817.binetflow"}
+]

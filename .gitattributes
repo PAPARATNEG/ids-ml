@@ -1,0 +1,5 @@
+# Манифесты IDS сверяют SHA-256 исходных файлов. Git сохраняет LF и на Windows.
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.joblib binary

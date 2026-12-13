@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "sources": {
+    "data_sources/cicids2017_improved/wednesday.csv": "bf46c5f3c792e8817381f724511229569606918eaf07ac986d7a2592b6341bc2",
+    "data_sources/cicids2017_improved/friday.csv": "ebd499e6f23bd59f9cb81bec28178491b02b925fa5640a24215c9437d79482d0",
+    "runs/ids_http_inputs/tii_http_dos.csv": "50cb90ee85f777885479c85a1400c40bcee4f9c2efb4a3297acd0fb5c4360a8a",
+    "data_sources/cicids2017_improved/monday.csv": "51fe5dc962626efb4ae70dce0303072fb780da0932822b651202ee9c2fbc1aff",
+    "data_sources/cicids2017_improved/tuesday.csv": "e2a0a5b631dfc6b455cc9f9a88b944110637d70a7f74171473925f76f38b6b0c",
+    "data_sources/cicids2017_improved/thursday.csv": "78a4d11eaf473d099e30e71ddb01e0f38218e844c0a9cdd36602145d674af482",
+    "runs/pcap_text_user_verified/text_benign.csv": "08c49c7ade0d2e50604cb81a302e0400b0bc2472093491e59138909d62c79555",
+    "runs/pcap_benign_followup/audio_benign.csv": "7d865af3387b0995989f75d9cb92a2e737600449ae02000a733ac8894e94e413",
+    "runs/pcap_benign_followup/background_benign.csv": "2aa65e4d391dfd6099dd3097435cf85429c8dc70910b2305883e69f5ae7f1455",
+    "runs/pcap_adaptation_inputs/mirai_ddos_http.csv": "aca9a0ad11d0379fa4a313711c72b967a823aebf5cc5171f5782acd4b64294cb",
+    "runs/pcap_adaptation_inputs/mirai_ddos_syn.csv": "9a433c5f571664db9645a6decaa029ca1d109df2d2aef51c5d0f3d0f8334b252",
+    "runs/pcap_adaptation_inputs/iot23_hue.csv": "94626125e18e221068e4357157003b38cd8beee2bfedd7279fd3a78e1bd1c870",
+    "runs/pcap_adaptation_inputs/iot23_door_lock.csv": "b592378515f606c4c8e4bbe8f8e3c86558513f83e632a9f0fc7fff14b95da9bd",
+    "runs/ids_http_inputs/mudscope_benign.csv": "23a5c054595419f42eef17c0e5f578ffe61b03ffc37f30d6c725cc0037022419"
+  },
+  "split": {
+    "train": [
+      "data_sources/cicids2017_improved/wednesday.csv",
+      "data_sources/cicids2017_improved/friday.csv",
+      "runs/ids_http_inputs/tii_http_dos.csv"
+    ],
+    "calibrate": [
+      "data_sources/cicids2017_improved/monday.csv",
+      "data_sources/cicids2017_improved/tuesday.csv",
+      "data_sources/cicids2017_improved/thursday.csv",
+      "runs/pcap_text_user_verified/text_benign.csv",
+      "runs/pcap_benign_followup/audio_benign.csv",
+      "runs/pcap_benign_followup/background_benign.csv",
+      "runs/ids_http_inputs/mudscope_benign.csv"
+    ],
+    "control": [
+      "runs/pcap_adaptation_inputs/mirai_ddos_http.csv",
+      "runs/pcap_adaptation_inputs/mirai_ddos_syn.csv",
+      "runs/pcap_adaptation_inputs/iot23_hue.csv",
+      "runs/pcap_adaptation_inputs/iot23_door_lock.csv"
+    ]
+  },
+  "sample": {
+    "wednesday": {
+      "0": 35000,
+      "1": 35000
+    },
+    "friday": {
+      "0": 35000,
+      "1": 35000
+    },
+    "tii_http_dos": {
+      "0": 0,
+      "1": 35000
+    }
+  },
+  "general_threshold": 0.6401506361496125,
+  "http_thresholds": {
+    "server_prior_30s": 473.00000000000006,
+    "server_shape_prior_30s": 473.00000000000006,
+    "http_history": 0.9315814610609309,
+    "http_flow_and_history": 0.7712374802425335
+  },
+  "model_sha256": "a80c0caec7989e9f444767afb841798dea6b49c45bcfc0d1b80ed9920e5f8ea1",
+  "base_model_sha256": "8f5f60d3f52ee9d24e8c24319a7c8cb2defeb76088f39bc432208d6b37a1c59b",
+  "feature_script_sha256": "67aa49bb4ec2721dd67206cf9133e8b8cc04672d01dbbdd615e78e5f494d236c",
+  "script_sha256": "b01df44388512755df969e82b84e926187decd5b0c511f67ca1993699edbd160",
+  "parent_pilot_sha256": "e1793f0a445fb7c623a8d524ee77c3e73f8f49d66f6f15115c952476d9078c0e",
+  "additional_calibration_data": "runs/ids_http_inputs/mudscope_benign.csv"
+}

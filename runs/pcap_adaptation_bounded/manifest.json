@@ -1,0 +1,73 @@
+{
+  "status": "completed",
+  "parameters": {
+    "coverage_run": "runs/cicids_coverage_final",
+    "policy": "runs/cicids_independent_gate/frozen_policy.json",
+    "split": "runs/pcap_adaptation_inputs/split.json",
+    "historical_dir": "data_sources/cicids2017_improved",
+    "output_dir": "runs/pcap_adaptation_bounded",
+    "jobs": 6,
+    "chunksize": 100000,
+    "normal_cap": 4000,
+    "attack_cap": 1500,
+    "rounds": 50,
+    "external_weight": 0.4,
+    "max_delta_step": 2.0
+  },
+  "script_sha256": "81da72680c7ba2b3e7f46bd488ffc9ab48fdfa08e5ec01eead54f9dd8bbf2b91",
+  "policy_sha256": "ea34be829648682029e1814ad81c366b79324e0121e81134cb23db846f433b90",
+  "split_sha256": "eba7f2f8d58379e1c1a8760efe506612aadcc593280953543ea10e2426049731",
+  "model_sha256": "8f5f60d3f52ee9d24e8c24319a7c8cb2defeb76088f39bc432208d6b37a1c59b",
+  "thresholds": {
+    "0.0": 0.9959449696497245,
+    "5e-05": 0.9301539953243766,
+    "0.0001": 0.4750651957979928,
+    "0.00015": 0.2611578474368094,
+    "0.00035": 0.10160051286798262
+  },
+  "fitted": {
+    "historical_training_rows": 32355,
+    "development": {
+      "text_benign": {
+        "input_rows": 210,
+        "unknown_label": 0,
+        "known_unscored": 12,
+        "benign": 198,
+        "attack": 0
+      },
+      "audio_benign": {
+        "input_rows": 189,
+        "unknown_label": 0,
+        "known_unscored": 7,
+        "benign": 182,
+        "attack": 0
+      },
+      "background_benign": {
+        "input_rows": 38,
+        "unknown_label": 0,
+        "known_unscored": 5,
+        "benign": 33,
+        "attack": 0
+      },
+      "mirai_ddos_ack_labelled": {
+        "input_rows": 12891,
+        "unknown_label": 9113,
+        "known_unscored": 0,
+        "benign": 0,
+        "attack": 3778
+      },
+      "mirai_scan_bruteforce_labelled": {
+        "input_rows": 5211,
+        "unknown_label": 2128,
+        "known_unscored": 0,
+        "benign": 0,
+        "attack": 3083
+      }
+    },
+    "fit_seconds": 0.38363729999400675,
+    "base_trees": 250,
+    "adapted_trees": 300,
+    "development_weight_share": 0.4
+  },
+  "general_model_alerts_enabled": true
+}

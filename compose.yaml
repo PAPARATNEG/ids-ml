@@ -1,0 +1,55 @@
+name: ids-ml
+
+x-ids-runtime: &ids-runtime
+  image: "${IDS_BASE_IMAGE:-ids-ml:local}"
+  platform: linux/amd64
+  user: "${IDS_UID:-1000}:${IDS_GID:-1000}"
+  init: true
+  cap_drop: [ALL]
+  security_opt:
+    - no-new-privileges:true
+
+x-ids-offline: &ids-offline
+  <<: *ids-runtime
+  profiles: [offline]
+  pull_policy: never
+  network_mode: none
+  command: ["--help"]
+  volumes:
+    - type: bind
+      source: ./docker-data/captures
+      target: /captures
+      read_only: true
+    - type: bind
+      source: ./docker-data/runs
+      target: /results
+
+services:
+  dashboard:
+    <<: *ids-runtime
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:${IDS_DASHBOARD_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - type: bind
+        source: ./docker-data/runs
+        target: /results
+        read_only: true
+
+  analyze:
+    <<: *ids-offline
+    entrypoint: ["python", "run_ids.py"]
+
+  auth-logs:
+    <<: *ids-offline
+    entrypoint: ["python", "ids_auth_logs.py"]
+
+  web-requests:
+    <<: *ids-offline
+    entrypoint: ["python", "ids_web_injection.py"]

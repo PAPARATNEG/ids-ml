@@ -1,0 +1,21 @@
+services:
+  dashboard:
+    image: ids-ml:defense-20261211
+    build: !reset null
+    pull_policy: never
+  analyze:
+    image: ids-ml:defense-20261211
+    entrypoint:
+      - python
+      - run_ids.py
+      - --jobs
+      - "2"
+      - --windows-profile
+      - --ipv6-dns
+      - --scan-min-ports
+      - "64"
+      - --botnet-service-context
+  auth-logs:
+    image: ids-ml:defense-20261211
+  web-requests:
+    image: ids-ml:defense-20261211

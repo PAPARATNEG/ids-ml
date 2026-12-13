@@ -1,0 +1,27 @@
+services:
+  live:
+    image: "${IDS_LIVE_IMAGE:-ids-ml:live}"
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: docker/live.Dockerfile
+      args:
+        IDS_LIVE_BASE: "${IDS_BASE_IMAGE:-ids-ml:local}"
+    profiles: [live]
+    pull_policy: never
+    network_mode: none
+    user: "${IDS_UID:-1000}:${IDS_GID:-1000}"
+    init: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - type: bind
+        source: ./docker-data/live
+        target: /inbox
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./docker-data/runs
+        target: /results

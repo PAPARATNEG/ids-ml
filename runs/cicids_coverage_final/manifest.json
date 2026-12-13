@@ -1,0 +1,483 @@
+{
+  "status": "completed",
+  "scope": "Historical CICIDS2017 disjoint test blocks within known captures",
+  "limitations": "Test blocks can be from the same attack episode as training blocks. Shared connection and exact model-vector matches are excluded from train and calibration. Causal history uses the earlier flows of the same capture. Candidate rules and model budget were selected using the historical captures.",
+  "daily_fpr_limit": 0.001,
+  "attack_recall_target": 0.8,
+  "block_seconds": 60,
+  "web_min_history": 720,
+  "scan_pair_window_seconds": 30,
+  "scan_pair_min_prior_ports": 100,
+  "scan_source_window_seconds": 60,
+  "scan_source_min_prior_ports": 240,
+  "profile": "context",
+  "connection_identity": "per-day 5-tuple + 120s idle gap",
+  "script_sha256": "a0d40bd1227ac7de4855d5271bcffe328530998ef5fe9801ef2eb3aaf3c0c067",
+  "context_sha256": "c77956644a0bf966ee33f449b795e2e6eaba335c1cd0870043595d274552e62a",
+  "fit_parameters": {
+    "trees": 250,
+    "normal_cap": 70000,
+    "attack_cap": 45000
+  },
+  "captures": {
+    "monday": {
+      "raw_rows": 371624,
+      "excluded_labels": 0,
+      "invalid_features": 3,
+      "eligible_rows": 371621,
+      "normal": 371621,
+      "attack": 0,
+      "sha256": "51fe5dc962626efb4ae70dce0303072fb780da0932822b651202ee9c2fbc1aff"
+    },
+    "tuesday": {
+      "raw_rows": 322078,
+      "excluded_labels": 39,
+      "invalid_features": 0,
+      "eligible_rows": 322039,
+      "normal": 315106,
+      "attack": 6933,
+      "sha256": "e2a0a5b631dfc6b455cc9f9a88b944110637d70a7f74171473925f76f38b6b0c"
+    },
+    "wednesday": {
+      "raw_rows": 496641,
+      "excluded_labels": 5876,
+      "invalid_features": 1,
+      "eligible_rows": 490764,
+      "normal": 319119,
+      "attack": 171645,
+      "sha256": "bf46c5f3c792e8817381f724511229569606918eaf07ac986d7a2592b6341bc2"
+    },
+    "thursday": {
+      "raw_rows": 362076,
+      "excluded_labels": 1997,
+      "invalid_features": 1,
+      "eligible_rows": 360078,
+      "normal": 288171,
+      "attack": 71907,
+      "sha256": "78a4d11eaf473d099e30e71ddb01e0f38218e844c0a9cdd36602145d674af482"
+    },
+    "friday": {
+      "raw_rows": 547557,
+      "excluded_labels": 4067,
+      "invalid_features": 0,
+      "eligible_rows": 543490,
+      "normal": 288544,
+      "attack": 254946,
+      "sha256": "ebd499e6f23bd59f9cb81bec28178491b02b925fa5640a24215c9437d79482d0"
+    }
+  },
+  "folds": {
+    "0": {
+      "training_rows": 440728,
+      "duplicates_removed": 116854,
+      "training_by_label": {
+        "BENIGN": 350000,
+        "Botnet": 438,
+        "DDoS": 41627,
+        "DoS GoldenEye": 5736,
+        "DoS Hulk": 44,
+        "DoS Slowhttptest": 1460,
+        "DoS Slowloris": 1351,
+        "FTP-Patator": 2377,
+        "Infiltration": 3,
+        "Infiltration - Portscan": 12732,
+        "Portscan": 23167,
+        "SSH-Patator": 1734,
+        "Web Attack - Brute Force": 45,
+        "Web Attack - SQL Injection": 3,
+        "Web Attack - XSS": 11
+      },
+      "thresholds": {
+        "0.0": 0.9893065391286221,
+        "5e-05": 0.8377562647403589,
+        "0.0001": 0.408087425966756,
+        "0.00015": 0.408087425966756,
+        "0.00035": 0.00902586855454331
+      },
+      "days": {
+        "monday": {
+          "test": 77710,
+          "training_candidates": 216648,
+          "calibration_candidates": 66008,
+          "calibration_overlap_removed": 2217
+        },
+        "tuesday": {
+          "test": 62370,
+          "training_candidates": 190599,
+          "calibration_candidates": 60038,
+          "calibration_overlap_removed": 1896
+        },
+        "wednesday": {
+          "test": 105942,
+          "training_candidates": 194029,
+          "calibration_candidates": 60715,
+          "calibration_overlap_removed": 24621
+        },
+        "thursday": {
+          "test": 69449,
+          "training_candidates": 214930,
+          "calibration_candidates": 67827,
+          "calibration_overlap_removed": 1647
+        },
+        "friday": {
+          "test": 129619,
+          "training_candidates": 302255,
+          "calibration_candidates": 82199,
+          "calibration_overlap_removed": 5347
+        }
+      },
+      "model_sha256": "67ba52c1112527c815a22396a73a7d6d87f27d33e471a630ad371c5b6cf5eb30"
+    },
+    "1": {
+      "training_rows": 441538,
+      "duplicates_removed": 113047,
+      "training_by_label": {
+        "BENIGN": 350000,
+        "Botnet": 469,
+        "DDoS": 41334,
+        "DoS GoldenEye": 6095,
+        "DoS Hulk": 140,
+        "DoS Slowhttptest": 732,
+        "DoS Slowloris": 1500,
+        "FTP-Patator": 2409,
+        "Infiltration": 3,
+        "Infiltration - Portscan": 11506,
+        "Portscan": 25491,
+        "SSH-Patator": 1798,
+        "Web Attack - Brute Force": 45,
+        "Web Attack - SQL Injection": 5,
+        "Web Attack - XSS": 11
+      },
+      "thresholds": {
+        "0.0": 0.9782343375195799,
+        "5e-05": 0.16401208738901238,
+        "0.0001": 0.04011487394246021,
+        "0.00015": 0.011554500547121937,
+        "0.00035": 0.0027477560809130376
+      },
+      "days": {
+        "monday": {
+          "test": 68225,
+          "training_candidates": 225365,
+          "calibration_candidates": 66713,
+          "calibration_overlap_removed": 2362
+        },
+        "tuesday": {
+          "test": 61934,
+          "training_candidates": 188136,
+          "calibration_candidates": 62848,
+          "calibration_overlap_removed": 2047
+        },
+        "wednesday": {
+          "test": 85336,
+          "training_candidates": 194820,
+          "calibration_candidates": 67224,
+          "calibration_overlap_removed": 29749
+        },
+        "thursday": {
+          "test": 69474,
+          "training_candidates": 214352,
+          "calibration_candidates": 68414,
+          "calibration_overlap_removed": 1835
+        },
+        "friday": {
+          "test": 87546,
+          "training_candidates": 309394,
+          "calibration_candidates": 117767,
+          "calibration_overlap_removed": 5029
+        }
+      },
+      "model_sha256": "1fee6a4a1584623cda3fecbad8ddbe1f1788e18c1ed98edb1fda65390fce2730"
+    },
+    "2": {
+      "training_rows": 435435,
+      "duplicates_removed": 102853,
+      "training_by_label": {
+        "BENIGN": 350000,
+        "Botnet": 444,
+        "DDoS": 39151,
+        "DoS GoldenEye": 3543,
+        "DoS Hulk": 57,
+        "DoS Slowhttptest": 680,
+        "DoS Slowloris": 1581,
+        "FTP-Patator": 2416,
+        "Infiltration": 1,
+        "Infiltration - Portscan": 10649,
+        "Portscan": 24991,
+        "SSH-Patator": 1858,
+        "Web Attack - Brute Force": 43,
+        "Web Attack - SQL Injection": 10,
+        "Web Attack - XSS": 11
+      },
+      "thresholds": {
+        "0.0": 0.9966584469878469,
+        "5e-05": 0.7296121831808672,
+        "0.0001": 0.32018599639427586,
+        "0.00015": 0.18915064159165354,
+        "0.00035": 0.020743614660650004
+      },
+      "days": {
+        "monday": {
+          "test": 69075,
+          "training_candidates": 217962,
+          "calibration_candidates": 73480,
+          "calibration_overlap_removed": 2078
+        },
+        "tuesday": {
+          "test": 64895,
+          "training_candidates": 185982,
+          "calibration_candidates": 62263,
+          "calibration_overlap_removed": 1866
+        },
+        "wednesday": {
+          "test": 96973,
+          "training_candidates": 190125,
+          "calibration_candidates": 65253,
+          "calibration_overlap_removed": 38526
+        },
+        "thursday": {
+          "test": 70249,
+          "training_candidates": 208630,
+          "calibration_candidates": 73060,
+          "calibration_overlap_removed": 1567
+        },
+        "friday": {
+          "test": 122796,
+          "training_candidates": 307788,
+          "calibration_candidates": 83054,
+          "calibration_overlap_removed": 6410
+        }
+      },
+      "model_sha256": "a2ff580ff116246e37c2fdfef264950118080339bfbc12f74093975e2da3b6ed"
+    },
+    "3": {
+      "training_rows": 436533,
+      "duplicates_removed": 105709,
+      "training_by_label": {
+        "BENIGN": 350000,
+        "Botnet": 420,
+        "DDoS": 37500,
+        "DoS GoldenEye": 2325,
+        "DoS Slowhttptest": 643,
+        "DoS Slowloris": 1714,
+        "FTP-Patator": 2370,
+        "Infiltration - Portscan": 12666,
+        "Portscan": 27048,
+        "SSH-Patator": 1781,
+        "Web Attack - Brute Force": 42,
+        "Web Attack - SQL Injection": 13,
+        "Web Attack - XSS": 11
+      },
+      "thresholds": {
+        "0.0": 0.9986044185795472,
+        "5e-05": 0.8538177996503286,
+        "0.0001": 0.3572015650897656,
+        "0.00015": 0.08791982296196633,
+        "0.00035": 0.0029673068673156475
+      },
+      "days": {
+        "monday": {
+          "test": 75558,
+          "training_candidates": 206180,
+          "calibration_candidates": 79008,
+          "calibration_overlap_removed": 2045
+        },
+        "tuesday": {
+          "test": 64129,
+          "training_candidates": 182347,
+          "calibration_candidates": 66943,
+          "calibration_overlap_removed": 1768
+        },
+        "wednesday": {
+          "test": 103779,
+          "training_candidates": 189438,
+          "calibration_candidates": 65630,
+          "calibration_overlap_removed": 33104
+        },
+        "thursday": {
+          "test": 74627,
+          "training_candidates": 202973,
+          "calibration_candidates": 74406,
+          "calibration_overlap_removed": 1873
+        },
+        "friday": {
+          "test": 89464,
+          "training_candidates": 314649,
+          "calibration_candidates": 107820,
+          "calibration_overlap_removed": 6245
+        }
+      },
+      "model_sha256": "300a0ac5f825ae94b40bf303787ec8add101ce0c9f42066be11a7259e74f9329"
+    },
+    "4": {
+      "training_rows": 429550,
+      "duplicates_removed": 87994,
+      "training_by_label": {
+        "BENIGN": 350000,
+        "Botnet": 437,
+        "DDoS": 38335,
+        "DoS GoldenEye": 5002,
+        "DoS Hulk": 31,
+        "DoS Slowhttptest": 501,
+        "DoS Slowloris": 1315,
+        "FTP-Patator": 2344,
+        "Infiltration": 2,
+        "Infiltration - Portscan": 13760,
+        "Portscan": 16049,
+        "SSH-Patator": 1712,
+        "Web Attack - Brute Force": 44,
+        "Web Attack - SQL Injection": 8,
+        "Web Attack - XSS": 10
+      },
+      "thresholds": {
+        "0.0": 0.9999631093499995,
+        "5e-05": 0.9999581477471412,
+        "0.0001": 0.9974379918758774,
+        "0.00015": 0.5823447011591291,
+        "0.00035": 0.159448883276151
+      },
+      "days": {
+        "monday": {
+          "test": 81053,
+          "training_candidates": 203899,
+          "calibration_candidates": 75714,
+          "calibration_overlap_removed": 1996
+        },
+        "tuesday": {
+          "test": 68711,
+          "training_candidates": 183957,
+          "calibration_candidates": 60581,
+          "calibration_overlap_removed": 1789
+        },
+        "wednesday": {
+          "test": 98734,
+          "training_candidates": 188848,
+          "calibration_candidates": 66381,
+          "calibration_overlap_removed": 39561
+        },
+        "thursday": {
+          "test": 76279,
+          "training_candidates": 208044,
+          "calibration_candidates": 67849,
+          "calibration_overlap_removed": 1600
+        },
+        "friday": {
+          "test": 114065,
+          "training_candidates": 274634,
+          "calibration_candidates": 123835,
+          "calibration_overlap_removed": 5784
+        }
+      },
+      "model_sha256": "4c6e81ec8dfab02fa73c175042a8d5b7b2d69292436fbe3b0cfcc31e21b68a9c"
+    }
+  },
+  "features": [
+    "Protocol",
+    "Flow Duration",
+    "Total Fwd Packet",
+    "Total Bwd packets",
+    "Total Length of Fwd Packet",
+    "Total Length of Bwd Packet",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Packet Length Min",
+    "Packet Length Max",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Fwd Segment Size Avg",
+    "Bwd Segment Size Avg",
+    "Fwd Bytes/Bulk Avg",
+    "Fwd Packet/Bulk Avg",
+    "Fwd Bulk Rate Avg",
+    "Bwd Bytes/Bulk Avg",
+    "Bwd Packet/Bulk Avg",
+    "Bwd Bulk Rate Avg",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "FWD Init Win Bytes",
+    "Bwd Init Win Bytes",
+    "Fwd Act Data Pkts",
+    "Fwd Seg Size Min",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "ICMP Code",
+    "ICMP Type",
+    "Total TCP Flow Time",
+    "service_group",
+    "source_prior_5s",
+    "source_prior_30s",
+    "source_prior_60s",
+    "source_prior_120s",
+    "pair_prior_5s",
+    "pair_prior_30s",
+    "pair_prior_60s",
+    "pair_prior_120s",
+    "service_prior_5s",
+    "service_prior_30s",
+    "service_prior_60s",
+    "service_prior_120s",
+    "shape_prior_5s",
+    "shape_prior_30s",
+    "shape_prior_60s",
+    "shape_prior_120s",
+    "source_distinct_hosts_5s",
+    "source_distinct_hosts_30s",
+    "source_distinct_hosts_60s",
+    "pair_small_flow_distinct_ports_5s",
+    "pair_small_flow_distinct_ports_30s",
+    "pair_small_flow_distinct_ports_60s",
+    "source_small_flow_distinct_ports_60s"
+  ],
+  "selected_historical_mode": "hybrid_ml_0.00035"
+}

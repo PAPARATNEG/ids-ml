@@ -1,0 +1,42 @@
+{
+  "development": [
+    {
+      "path": "runs/pcap_text_user_verified/text_benign.csv",
+      "sha256": "08c49c7ade0d2e50604cb81a302e0400b0bc2472093491e59138909d62c79555"
+    },
+    {
+      "path": "runs/pcap_benign_followup/audio_benign.csv",
+      "sha256": "7d865af3387b0995989f75d9cb92a2e737600449ae02000a733ac8894e94e413"
+    },
+    {
+      "path": "runs/pcap_benign_followup/background_benign.csv",
+      "sha256": "2aa65e4d391dfd6099dd3097435cf85429c8dc70910b2305883e69f5ae7f1455"
+    },
+    {
+      "path": "runs/pcap_botnet_label_check/mirai_ddos_ack_labelled.csv",
+      "sha256": "1b50e39e67ee2314b082769ec41de7057108a2cbed46d961a5f95b54fd07a523"
+    },
+    {
+      "path": "runs/pcap_botnet_label_check/mirai_scan_bruteforce_labelled.csv",
+      "sha256": "d34e154cc95c97c1ba46ed3ca8574366009b2417cf047583dee3161d8de1fb1f"
+    }
+  ],
+  "control": [
+    {
+      "path": "mirai_ddos_syn.csv",
+      "sha256": "9a433c5f571664db9645a6decaa029ca1d109df2d2aef51c5d0f3d0f8334b252"
+    },
+    {
+      "path": "mirai_ddos_http.csv",
+      "sha256": "aca9a0ad11d0379fa4a313711c72b967a823aebf5cc5171f5782acd4b64294cb"
+    },
+    {
+      "path": "iot23_hue.csv",
+      "sha256": "94626125e18e221068e4357157003b38cd8beee2bfedd7279fd3a78e1bd1c870"
+    },
+    {
+      "path": "iot23_door_lock.csv",
+      "sha256": "b592378515f606c4c8e4bbe8f8e3c86558513f83e632a9f0fc7fff14b95da9bd"
+    }
+  ]
+}

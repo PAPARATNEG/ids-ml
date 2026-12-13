@@ -1,0 +1,18 @@
+{
+  "variant": "http_flow_and_history",
+  "training_manifest_sha256": "16715351e632ff74640dcc2bc930c3e1d27f70f90b342726c51259c0bafa6b38",
+  "decision": "Use the 30-second unanswered-connection rule after comparison on known HCRL and MUDscope captures.",
+  "unanswered_tcp": {
+    "threshold": 2.0000000000000004,
+    "script_sha256": "9d5b1bf2bba48d14afc3b08375693e6a5a97b3249c81818e6c1e8cc2f70a4828",
+    "calibration_sha256": "84f9d7166c4c7a58ada573acade98c390b794cc16390f48eb99632ae461e7f73",
+    "window_seconds": 30
+  },
+  "comparison_sha256": [
+    "f971c6fb82d0016c37e1d554a6142805cf9d1807c52ca31ecbdf2bfcf3c9d6f6",
+    "1ff1e2a76b1a763c6dd3b7bce2c622b00ef35b61b34a912b9a6aec3ee6ca9129",
+    "94594b6dc1843ed1667acdbe5e9420e044491eb3c04d5fed9e3c93547264c70e",
+    "edd1a0c286a04c87a02233d92b32d50f176ca8c1f91e761ee89d9816a440c0e5",
+    "43f0d06543944ace76237309257e116a55b0ad3862f5d289155e379a86c8edd7"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "dependencies": {
+    "parent": "6a20dc51a2b3425fec82e49ee1f172a1a0a2419fbcc7295e04204f82fd51a9d3",
+    "web_policy": "9ecfd4f38ffdbb6ef2d19356c2d8cbbba68e34b00f6892cea18a0606b7ca28d1",
+    "web_context": "39158b60660f661ec2301c7f7be915fe1b0cd03c2315333fb3ab0bd3459833f1",
+    "iot_context": "25471959b154de16a88f1fa1e2beff978536e5706ef0dea867c089c528bc328a",
+    "policy_code": "89ff9f6f4091521aa4bf0e4600ee7536b7b0ab4a5c05dfdeaff172cf16393bfc"
+  },
+  "model_sha256": "39efb0b49ec868f2f4ad8bae864cd42f6a85368405de1fede00a7a9d717daee7",
+  "sources": {
+    "train": {
+      "runs/ids_sql_injection_external/edge_heart_rate_labelled.csv": "6020a5b2575229e1b688eccbbc5400ef8be90d84e71750280299b065fa6b38ee",
+      "runs/ids_sql_injection_external/edge_flame_labelled.csv": "0450ffd7152a7bb7af7ef26cd15854d91b3998861a4edad2d8af41727626247a",
+      "runs/ids_iot_protocols/mqtt_nominal_ether_labelled.csv": "74cb169508b816746d9dd633e1e0676c5069ff093f5332401f28d290e599f2cd",
+      "runs/ids_iot_protocols/mqtt_bruteforce_labelled.csv": "89580ff2d63a225afcf267fdcaaa8eb1c06cdc99c83761e8491d01ae3070e0c0",
+      "runs/ids_iot_protocols/mqtt_flood_labelled.csv": "1cf471c4d49734cdcf33e9d3224776c64983767ec60d6f76cfa083917818fda5",
+      "runs/ids_sql_injection_external/edge_modbus_labelled.csv": "2afd4a2b4a094b2645ba9104ee252e18b1d0512f9f79828726428639e250e593",
+      "runs/ids_iot_protocols/cset_Modbus_polling_only_6RTU(2)_labelled.csv": "3759eabbff4bba5fa653523aa8a212ffa86f3f00249397e1567bbd02c7474001",
+      "runs/ids_iot_protocols/cset_characterization_modbus_6RTU_with_operate_labelled.csv": "9c60aca16c649fa1ca65a593b87911c1dc22e996bbbaac0462858f827d7a4ed8",
+      "runs/ids_iot_protocols/cset_channel_4d_5s_labelled.csv": "5ff9999e9642b8a12a746d0e71ea625160e93b92225202bae2f163d5733b83e9",
+      "runs/ids_iot_protocols/cset_channel_5d_3s_labelled.csv": "27cbc8e6688343a7d4299a940317509a728e9e4cc49a9f238a6d5c8bb172ef2d"
+    },
+    "calibrate": {
+      "runs/ids_sql_injection_external/edge_ph_labelled.csv": "87b5e2e2e7330a88cb6133f23601ebe05fe1b8ae9df9e8b87d97dc9ff13ab34e",
+      "runs/ids_iot_protocols/cset_run11_labelled.csv": "0e5c5a8ba35aa1f9000fdff4c340e0733e75f8bcfd6a8ce5ba90f798fd2b083f",
+      "runs/ids_iot_protocols/edge_distance_labelled.csv": "6c0f375d47f58921cb2774297cc0b3493156c4c595f1886c7a54565111c49621",
+      "runs/ids_iot_protocols/cset_run8_labelled.csv": "16c13839bf38850ee477517cf18bfbf9e4df0b57688c5e55563b3c2c02af66bf",
+      "runs/ids_iot_protocols/edge_ir_receiver_labelled.csv": "8ee4305733574c7f45ce2f81c473bb2bc21f57ae4ce9d17de8a6d8c73380bdd1"
+    },
+    "development": {
+      "runs/ids_iot_protocols/mqtt_malaria_labelled.csv": "f8c68f7b141101f566fa3681b55909fc939fc272fc294fb0b902c0cf8226cf9b",
+      "runs/ids_iot_protocols/cset_run1_6rtu(1)_labelled.csv": "88e47a8e336a7a3814bcab07f0b7220e95fafd9864932ed59b0471f68f7ca5b8",
+      "runs/ids_iot_protocols/cset_channel_4d_12s_labelled.csv": "8fec288889d0316b38afbc1a1a59a6821201a5fd5ec6d11dec4ce461f57b6b9e"
+    },
+    "control": {
+      "runs/ids_iot_protocols/mqtt_slow_labelled.csv": "1b54414dd71a769ea8a77faedde43ed05c526667a9bee57f90ebb771842dae96",
+      "runs/ids_iot_protocols/cset_channel_4d_9s_labelled.csv": "6da2385da92e7d5e156375c4e75611a7aa3f7d094d13b5a5b254dc5b15096ce9",
+      "runs/ids_iot_protocols/cset_run1_12rtu_complete_labelled.csv": "f12bae8f36629fa8152294c11f2a3b555daca45a9a5d83d1ee96a1f119b7df83",
+      "runs/ids_iot_protocols/edge_soil_moisture_labelled.csv": "a7a5715038c849108a0ea1d31fec54fd5c33c56290d572e7e03b752947aa3156",
+      "runs/ids_iot_protocols/cset_run1_3rtu_verified_labelled.csv": "337ce041e4f62597e59193ca2b001079d9898d14f52d7b0e210ee20177264422",
+      "runs/ids_iot_protocols/edge_sound_labelled.csv": "7211335d71733b47e47c8effc6da9717fb35e5f48aac44072577e7cec5de12c2"
+    },
+    "regression": {
+      "runs/ids_iot_protocols/mqtt_malformed_labelled.csv": "20f803b64697fa2c062e7746581f3daef8c39656396fcfd7b68b1caa83789b35",
+      "runs/ids_iot_protocols/cset_send_a_fake_command_modbus_6RTU_with_operate_labelled.csv": "ba252a78b7950bf03fa3ce71eb2a0d0793c66bb311b091eeeca96c03cdfc54ed",
+      "data_sources/cicids2017_improved/monday.csv": "51fe5dc962626efb4ae70dce0303072fb780da0932822b651202ee9c2fbc1aff",
+      "data_sources/cicids2017_improved/tuesday.csv": "e2a0a5b631dfc6b455cc9f9a88b944110637d70a7f74171473925f76f38b6b0c",
+      "data_sources/cicids2017_improved/wednesday.csv": "bf46c5f3c792e8817381f724511229569606918eaf07ac986d7a2592b6341bc2",
+      "data_sources/cicids2017_improved/thursday.csv": "78a4d11eaf473d099e30e71ddb01e0f38218e844c0a9cdd36602145d674af482",
+      "data_sources/cicids2017_improved/friday.csv": "ebd499e6f23bd59f9cb81bec28178491b02b925fa5640a24215c9437d79482d0",
+      "runs/ids_sql_injection_external/edge_sql_labelled.csv": "ec18f3b3ede23741a218eda2bcdaa1f4f5d534a131626d584e1e3a8e71b2c671",
+      "runs/ids_botnet_inputs/hcrl_ack_1_packet.csv": "c0d318f6a69e7161ac6d3dee96690d7440c57320902444082a92ebe79ea0f337",
+      "runs/ids_botnet_inputs/hcrl_ack_2_packet.csv": "4e41d464b1302d644aeb40bb671b384f951fc95dea0a706cb2ff1f55664693d0",
+      "runs/ids_botnet_inputs/hcrl_benign.csv": "0752cd0a6fd979b843bc884dbee9a6122934645a5fd717b4746af6a4d1bbcc5a",
+      "runs/ids_botnet_inputs/iot23_benign_75.csv": "9d96bfc3dfabb317e446ab45f3dd6bc438e8c618814348d060bfd8a6fb77fbf1",
+      "runs/ids_botnet_inputs/iot23_hajime_9_prefix_labelled.csv": "d9bc1e18115d4823cdc77add85fc15653a22a3ffe52c44bae8a58d853c635122",
+      "runs/pcap_adaptation_inputs/mirai_ddos_http.csv": "aca9a0ad11d0379fa4a313711c72b967a823aebf5cc5171f5782acd4b64294cb",
+      "runs/pcap_adaptation_inputs/mirai_ddos_syn.csv": "9a433c5f571664db9645a6decaa029ca1d109df2d2aef51c5d0f3d0f8334b252"
+    }
+  },
+  "split_sha256": "dcb769ec5b96b47babc35b3e16e102a3daae759d8f939d5404ff9722d3e13149",
+  "training_counts": {
+    "edge_heart_rate_labelled": {
+      "mqtt": {
+        "0": 9826,
+        "1": 0
+      },
+      "modbus": {
+        "0": 0,
+        "1": 0
+      }
+    },
+    "edge_flame_labelled": {
+      "mqtt": {
+        "0": 30000,
+        "1": 0
+      },
+      "modbus": {
+        "0": 0,
+        "1": 0
+      }
+    },
+    "mqtt_nominal_ether_labelled": {
+      "mqtt": {
+        "0": 2258,
+        "1": 0
+      },
+      "modbus": {
+        "0": 0,
+        "1": 0
+      }
+    },
+    "mqtt_bruteforce_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 1430
+      },
+      "modbus": {
+        "0": 0,
+        "1": 0
+      }
+    },
+    "mqtt_flood_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 2
+      },
+      "modbus": {
+        "0": 0,
+        "1": 0
+      }
+    },
+    "edge_modbus_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 0
+      },
+      "modbus": {
+        "0": 184,
+        "1": 0
+      }
+    },
+    "cset_Modbus_polling_only_6RTU(2)_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 0
+      },
+      "modbus": {
+        "0": 6424,
+        "1": 0
+      }
+    },
+    "cset_characterization_modbus_6RTU_with_operate_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 0
+      },
+      "modbus": {
+        "0": 615,
+        "1": 6
+      }
+    },
+    "cset_channel_4d_5s_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 0
+      },
+      "modbus": {
+        "0": 0,
+        "1": 9361
+      }
+    },
+    "cset_channel_5d_3s_labelled": {
+      "mqtt": {
+        "0": 0,
+        "1": 0
+      },
+      "modbus": {
+        "0": 0,
+        "1": 12512
+      }
+    }
+  },
+  "modbus_clients_sha256": "d4c22414f7bea95223806b8b08e6e08a74a58643faf73b3e66e339a3f0719739",
+  "service_calibration_budget": 0.0005,
+  "mqtt_novelty": {
+    "threshold": 1.1071919772464882,
+    "reference_shapes": 11821,
+    "calibration_budget": 0.0003
+  },
+  "comparisons": {
+    "mqtt": [
+      {
+        "calibration_benign": 197967,
+        "min_recall": 1.0,
+        "max_fpr": null,
+        "profile": "lightgbm_flow",
+        "threshold": 0.37691878059669964
+      },
+      {
+        "calibration_benign": 197967,
+        "min_recall": 1.0,
+        "max_fpr": null,
+        "profile": "lightgbm_history",
+        "threshold": 0.0023190479410019537
+      },
+      {
+        "calibration_benign": 197967,
+        "min_recall": 1.0,
+        "max_fpr": null,
+        "profile": "random_forest_history",
+        "threshold": 0.05650497058271449
+      }
+    ],
+    "modbus": [
+      {
+        "calibration_benign": 13113,
+        "min_recall": 0.49017104927240235,
+        "max_fpr": 0.0,
+        "profile": "lightgbm_flow",
+        "threshold": 0.999598442375592
+      },
+      {
+        "calibration_benign": 13113,
+        "min_recall": 0.9844268572887414,
+        "max_fpr": 0.0,
+        "profile": "lightgbm_history",
+        "threshold": 0.9972024848005918
+      },
+      {
+        "calibration_benign": 13113,
+        "min_recall": 0.9956599438345672,
+        "max_fpr": 0.0,
+        "profile": "random_forest_history",
+        "threshold": 0.5723220601590802
+      }
+    ]
+  },
+  "chosen": {
+    "mqtt": {
+      "profile": "lightgbm_flow",
+      "threshold": 0.37691878059669964
+    },
+    "modbus": {
+      "profile": "random_forest_history",
+      "threshold": 0.5723220601590802
+    }
+  }
+}

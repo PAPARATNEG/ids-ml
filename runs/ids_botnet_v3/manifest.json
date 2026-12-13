@@ -1,0 +1,122 @@
+{
+  "source_hashes": {
+    "runs/pcap_text_user_verified/text_benign.csv": "08c49c7ade0d2e50604cb81a302e0400b0bc2472093491e59138909d62c79555",
+    "runs/pcap_benign_followup/audio_benign.csv": "7d865af3387b0995989f75d9cb92a2e737600449ae02000a733ac8894e94e413",
+    "runs/ids_http_inputs/mudscope_benign.csv": "23a5c054595419f42eef17c0e5f578ffe61b03ffc37f30d6c725cc0037022419",
+    "runs/pcap_botnet_label_check/mirai_scan_bruteforce_labelled.csv": "d34e154cc95c97c1ba46ed3ca8574366009b2417cf047583dee3161d8de1fb1f",
+    "runs/ids_botnet_inputs/iot23_muhstik_3_labelled.csv": "1977301258ece256246e9d292a8b579dc38ea381ea296a6c4f65431e96da1419",
+    "data_sources/cicids2017_improved/tuesday.csv": "e2a0a5b631dfc6b455cc9f9a88b944110637d70a7f74171473925f76f38b6b0c",
+    "runs/ids_botnet_inputs/hcrl_benign.csv": "0752cd0a6fd979b843bc884dbee9a6122934645a5fd717b4746af6a4d1bbcc5a",
+    "runs/pcap_benign_followup/background_benign.csv": "2aa65e4d391dfd6099dd3097435cf85429c8dc70910b2305883e69f5ae7f1455",
+    "runs/pcap_botnet_label_check/mirai_ddos_ack_labelled.csv": "1b50e39e67ee2314b082769ec41de7057108a2cbed46d961a5f95b54fd07a523",
+    "data_sources/cicids2017_improved/wednesday.csv": "bf46c5f3c792e8817381f724511229569606918eaf07ac986d7a2592b6341bc2",
+    "data_sources/cicids2017_improved/monday.csv": "51fe5dc962626efb4ae70dce0303072fb780da0932822b651202ee9c2fbc1aff",
+    "data_sources/cicids2017_improved/friday.csv": "ebd499e6f23bd59f9cb81bec28178491b02b925fa5640a24215c9437d79482d0",
+    "data_sources/cicids2017_improved/thursday.csv": "78a4d11eaf473d099e30e71ddb01e0f38218e844c0a9cdd36602145d674af482",
+    "runs/ids_botnet_inputs/tii_telnet.csv": "97f26da6c17d0529dadf559f18b486a5155e3d8476f8e51ae169a1bdd1e8b43e",
+    "runs/ids_botnet_inputs/darpa_telnet_cal.csv": "5426a12fc1db68efc4ad5b89f9ad04a9d1c878163e028272faa66e509d45d635",
+    "runs/ids_botnet_inputs/iot23_hide_seek_1_labelled.csv": "86227377426d16c40c1d889d3679f9e651fd6d0b7bdcf278cb2fb0f7fc116ca2"
+  },
+  "control_hashes": {
+    "runs/ids_botnet_inputs/hcrl_telnet_2_benchmark.csv": "7b2338a959f105b6909f7c1fdd23fec7ec1eb2d9da97c5cef347e756abb44156",
+    "runs/ids_botnet_inputs/hcrl_telnet_5_benchmark.csv": "3333fff8086f4ebf9d04d9b281805631831ae28c3acb80dd923447e809890e09",
+    "runs/ids_botnet_inputs/hcrl_ack_1_packet.csv": "c0d318f6a69e7161ac6d3dee96690d7440c57320902444082a92ebe79ea0f337",
+    "runs/ids_botnet_inputs/hcrl_ack_2_packet.csv": "4e41d464b1302d644aeb40bb671b384f951fc95dea0a706cb2ff1f55664693d0",
+    "runs/ids_botnet_inputs/iot23_benign_74.csv": "d26c294d36f77f00a78a447f3c4dd300aa9581cdbc8c2d80d5b2028c47186ca9",
+    "runs/ids_botnet_inputs/iot23_benign_76.csv": "91957b8ccbc61ff74ff1959ed80b410d89bfd7de6a2d3b6addb1978963809f74",
+    "runs/ids_botnet_inputs/iot23_benign_41.csv": "5bbc722acad766ad6f9c96b3f2d994dc6e4eaabc592a44b5ab4724649ede91f1",
+    "runs/ids_botnet_inputs/darpa_telnet_check.csv": "6525977e12e004d40576d639274ee9b6fc0003888c82d816ae04e7cc139c8214"
+  },
+  "model_sha256": "6a20dc51a2b3425fec82e49ee1f172a1a0a2419fbcc7295e04204f82fd51a9d3",
+  "context_sha256": "cba15bea1920ff9a33c544b264b759bacf8c4809227b7840b056b053fda580a0",
+  "http_policy_sha256": "89892c176e0ed9682106aaee6c888a9061c85969428ca3c3ede9fa561e7e8a12",
+  "training": {
+    "mirai_ddos_ack_labelled": {
+      "ack": {
+        "0": 0,
+        "1": 3752
+      }
+    },
+    "wednesday": {
+      "ack": {
+        "0": 3005,
+        "1": 0
+      }
+    },
+    "friday": {
+      "ack": {
+        "0": 2582,
+        "1": 0
+      }
+    }
+  },
+  "comparisons": {
+    "telnet": {
+      "thresholds": {
+        "pair_prior_30s": 2.0000000000000004,
+        "destinations_prior_30s": 2.0
+      },
+      "development_detected_with_profile": {
+        "pair_prior_30s": 5078,
+        "destinations_prior_30s": 5079
+      }
+    },
+    "ack": {
+      "thresholds": {
+        "model": 0.7906839389501771
+      },
+      "development_detected_with_profile": {
+        "model": 3753
+      }
+    },
+    "scan": {
+      "thresholds": {
+        "service_destinations_prior_120s": 4.0
+      },
+      "development_detected_with_profile": {
+        "service_destinations_prior_120s": 245111
+      }
+    },
+    "upload": {
+      "thresholds": {
+        "outbound_only_payload": 1.0,
+        "uploads_prior_900s": 2.0
+      },
+      "development_detected_with_profile": {
+        "outbound_only_payload": 0,
+        "uploads_prior_900s": 0
+      }
+    }
+  },
+  "settings": {
+    "telnet": {
+      "pair_prior_30s": 2.0000000000000004,
+      "destinations_prior_30s": 2.0
+    },
+    "ack": {
+      "model": 0.7906839389501771
+    },
+    "scan": {
+      "service_destinations_prior_120s": 4.0
+    },
+    "upload": {
+      "outbound_only_payload": 1.0,
+      "uploads_prior_900s": 2.0
+    }
+  },
+  "general_threshold": 0.9923843644964615,
+  "advisory_rules": [
+    "persistent_upload"
+  ],
+  "control_scope": {
+    "hcrl_telnet_2_benchmark": "telnet",
+    "hcrl_telnet_5_benchmark": "telnet"
+  },
+  "split_sha256": "7f8f39ce9390f0f39930369b849714796fa187ac50124faa2e1370b054ff9e74",
+  "flow_rules_sha256": "5bd2c3761691fe61297e5f42d55567c192050202ad72da21f359e4199bff2626",
+  "http_response_sha256": "e954f0cb52adad8d9f933287abb201ed6f48f5d9e3e942814547da9a638eb555",
+  "http_response_confirmation": {
+    "min_server_bytes": 8192,
+    "min_response_ratio": 256
+  }
+}

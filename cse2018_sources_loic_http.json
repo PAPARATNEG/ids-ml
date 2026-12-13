@@ -1,0 +1,5 @@
+[
+  {"file": "cse2018_hulk_2018-02-16.csv", "date": "2018-02-16", "role": "train", "expected": "DoS Hulk", "keys": ["Friday-16-02-2018_TrafficForML_CICFlowMeter.csv"]},
+  {"file": "cse2018_ddos_2018-02-20.csv", "date": "2018-02-20", "role": "train", "expected": "DDoS", "ddos_tcp_only": true, "keys": ["Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv"]},
+  {"file": "cse2018_benign_2018-02-15.csv", "date": "2018-02-15", "role": "validation", "expected": "BENIGN", "keys": ["Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv"]}
+]

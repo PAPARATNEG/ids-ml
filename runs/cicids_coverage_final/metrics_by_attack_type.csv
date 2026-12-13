@@ -1,0 +1,121 @@
+mode,day,category,attack,detected,missed,recall,rows_with_category_in_training,meets_recall_target
+web_60s,tuesday,FTP-Patator,3972,0,3972,0.0,,False
+web_60s,tuesday,SSH-Patator,2961,0,2961,0.0,,False
+web_60s,wednesday,DoS GoldenEye,7567,231,7336,0.030527289546716005,,False
+web_60s,wednesday,DoS Hulk,158468,156455,2013,0.9872971199232653,,True
+web_60s,wednesday,DoS Slowhttptest,1740,0,1740,0.0,,False
+web_60s,wednesday,DoS Slowloris,3859,0,3859,0.0,,False
+web_60s,wednesday,Heartbleed,11,0,11,0.0,,False
+web_60s,thursday,Infiltration,36,0,36,0.0,,False
+web_60s,thursday,Infiltration - Portscan,71767,0,71767,0.0,,False
+web_60s,thursday,Web Attack - Brute Force,73,0,73,0.0,,False
+web_60s,thursday,Web Attack - SQL Injection,13,0,13,0.0,,False
+web_60s,thursday,Web Attack - XSS,18,0,18,0.0,,False
+web_60s,friday,Botnet,736,0,736,0.0,,False
+web_60s,friday,DDoS,95144,93461,1683,0.9823110232910115,,True
+web_60s,friday,Portscan,159066,0,159066,0.0,,False
+web_and_scan,tuesday,FTP-Patator,3972,0,3972,0.0,,False
+web_and_scan,tuesday,SSH-Patator,2961,0,2961,0.0,,False
+web_and_scan,wednesday,DoS GoldenEye,7567,231,7336,0.030527289546716005,,False
+web_and_scan,wednesday,DoS Hulk,158468,156455,2013,0.9872971199232653,,True
+web_and_scan,wednesday,DoS Slowhttptest,1740,0,1740,0.0,,False
+web_and_scan,wednesday,DoS Slowloris,3859,0,3859,0.0,,False
+web_and_scan,wednesday,Heartbleed,11,0,11,0.0,,False
+web_and_scan,thursday,Infiltration,36,0,36,0.0,,False
+web_and_scan,thursday,Infiltration - Portscan,71767,62702,9065,0.8736884640572965,,True
+web_and_scan,thursday,Web Attack - Brute Force,73,0,73,0.0,,False
+web_and_scan,thursday,Web Attack - SQL Injection,13,0,13,0.0,,False
+web_and_scan,thursday,Web Attack - XSS,18,0,18,0.0,,False
+web_and_scan,friday,Botnet,736,0,736,0.0,,False
+web_and_scan,friday,DDoS,95144,93461,1683,0.9823110232910115,,True
+web_and_scan,friday,Portscan,159066,154578,4488,0.9717852966693071,,True
+network_rules,tuesday,FTP-Patator,3972,0,3972,0.0,,False
+network_rules,tuesday,SSH-Patator,2961,0,2961,0.0,,False
+network_rules,wednesday,DoS GoldenEye,7567,231,7336,0.030527289546716005,,False
+network_rules,wednesday,DoS Hulk,158468,156455,2013,0.9872971199232653,,True
+network_rules,wednesday,DoS Slowhttptest,1740,0,1740,0.0,,False
+network_rules,wednesday,DoS Slowloris,3859,0,3859,0.0,,False
+network_rules,wednesday,Heartbleed,11,11,0,1.0,,True
+network_rules,thursday,Infiltration,36,30,6,0.8333333333333334,,True
+network_rules,thursday,Infiltration - Portscan,71767,62702,9065,0.8736884640572965,,True
+network_rules,thursday,Web Attack - Brute Force,73,0,73,0.0,,False
+network_rules,thursday,Web Attack - SQL Injection,13,0,13,0.0,,False
+network_rules,thursday,Web Attack - XSS,18,0,18,0.0,,False
+network_rules,friday,Botnet,736,0,736,0.0,,False
+network_rules,friday,DDoS,95144,93461,1683,0.9823110232910115,,True
+network_rules,friday,Portscan,159066,154578,4488,0.9717852966693071,,True
+hybrid_ml_0.0,tuesday,FTP-Patator,3972,3939,33,0.9916918429003021,3972.0,True
+hybrid_ml_0.0,tuesday,SSH-Patator,2961,2916,45,0.9848024316109423,2961.0,True
+hybrid_ml_0.0,wednesday,DoS GoldenEye,7567,7548,19,0.9974890973965904,7567.0,True
+hybrid_ml_0.0,wednesday,DoS Hulk,158468,157761,707,0.9955385314385239,121879.0,True
+hybrid_ml_0.0,wednesday,DoS Slowhttptest,1740,1172,568,0.6735632183908046,1740.0,False
+hybrid_ml_0.0,wednesday,DoS Slowloris,3859,3156,703,0.81782845296709,3859.0,True
+hybrid_ml_0.0,wednesday,Heartbleed,11,11,0,1.0,0.0,True
+hybrid_ml_0.0,thursday,Infiltration,36,30,6,0.8333333333333334,28.0,True
+hybrid_ml_0.0,thursday,Infiltration - Portscan,71767,70996,771,0.9892569008039906,71767.0,True
+hybrid_ml_0.0,thursday,Web Attack - Brute Force,73,72,1,0.9863013698630136,73.0,True
+hybrid_ml_0.0,thursday,Web Attack - SQL Injection,13,6,7,0.46153846153846156,13.0,False
+hybrid_ml_0.0,thursday,Web Attack - XSS,18,18,0,1.0,18.0,True
+hybrid_ml_0.0,friday,Botnet,736,657,79,0.8926630434782609,736.0,True
+hybrid_ml_0.0,friday,DDoS,95144,95104,40,0.999579584629614,95144.0,True
+hybrid_ml_0.0,friday,Portscan,159066,156940,2126,0.9866344787698188,159066.0,True
+hybrid_ml_5e-05,tuesday,FTP-Patator,3972,3942,30,0.9924471299093656,3972.0,True
+hybrid_ml_5e-05,tuesday,SSH-Patator,2961,2917,44,0.9851401553529213,2961.0,True
+hybrid_ml_5e-05,wednesday,DoS GoldenEye,7567,7565,2,0.999735694462799,7567.0,True
+hybrid_ml_5e-05,wednesday,DoS Hulk,158468,157761,707,0.9955385314385239,121879.0,True
+hybrid_ml_5e-05,wednesday,DoS Slowhttptest,1740,1173,567,0.6741379310344827,1740.0,False
+hybrid_ml_5e-05,wednesday,DoS Slowloris,3859,3525,334,0.9134490800725577,3859.0,True
+hybrid_ml_5e-05,wednesday,Heartbleed,11,11,0,1.0,0.0,True
+hybrid_ml_5e-05,thursday,Infiltration,36,30,6,0.8333333333333334,28.0,True
+hybrid_ml_5e-05,thursday,Infiltration - Portscan,71767,71119,648,0.9909707804422645,71767.0,True
+hybrid_ml_5e-05,thursday,Web Attack - Brute Force,73,72,1,0.9863013698630136,73.0,True
+hybrid_ml_5e-05,thursday,Web Attack - SQL Injection,13,10,3,0.7692307692307693,13.0,False
+hybrid_ml_5e-05,thursday,Web Attack - XSS,18,18,0,1.0,18.0,True
+hybrid_ml_5e-05,friday,Botnet,736,672,64,0.9130434782608695,736.0,True
+hybrid_ml_5e-05,friday,DDoS,95144,95142,2,0.9999789792314807,95144.0,True
+hybrid_ml_5e-05,friday,Portscan,159066,158869,197,0.9987615203751902,159066.0,True
+hybrid_ml_0.0001,tuesday,FTP-Patator,3972,3962,10,0.9974823766364552,3972.0,True
+hybrid_ml_0.0001,tuesday,SSH-Patator,2961,2948,13,0.9956095913542722,2961.0,True
+hybrid_ml_0.0001,wednesday,DoS GoldenEye,7567,7566,1,0.9998678472313995,7567.0,True
+hybrid_ml_0.0001,wednesday,DoS Hulk,158468,157788,680,0.9957089128404473,121879.0,True
+hybrid_ml_0.0001,wednesday,DoS Slowhttptest,1740,1574,166,0.9045977011494253,1740.0,True
+hybrid_ml_0.0001,wednesday,DoS Slowloris,3859,3816,43,0.9888572168955688,3859.0,True
+hybrid_ml_0.0001,wednesday,Heartbleed,11,11,0,1.0,0.0,True
+hybrid_ml_0.0001,thursday,Infiltration,36,30,6,0.8333333333333334,28.0,True
+hybrid_ml_0.0001,thursday,Infiltration - Portscan,71767,71270,497,0.9930748115429097,71767.0,True
+hybrid_ml_0.0001,thursday,Web Attack - Brute Force,73,72,1,0.9863013698630136,73.0,True
+hybrid_ml_0.0001,thursday,Web Attack - SQL Injection,13,10,3,0.7692307692307693,13.0,False
+hybrid_ml_0.0001,thursday,Web Attack - XSS,18,18,0,1.0,18.0,True
+hybrid_ml_0.0001,friday,Botnet,736,723,13,0.9823369565217391,736.0,True
+hybrid_ml_0.0001,friday,DDoS,95144,95144,0,1.0,95144.0,True
+hybrid_ml_0.0001,friday,Portscan,159066,159007,59,0.9996290847824174,159066.0,True
+hybrid_ml_0.00015,tuesday,FTP-Patator,3972,3962,10,0.9974823766364552,3972.0,True
+hybrid_ml_0.00015,tuesday,SSH-Patator,2961,2950,11,0.9962850388382303,2961.0,True
+hybrid_ml_0.00015,wednesday,DoS GoldenEye,7567,7566,1,0.9998678472313995,7567.0,True
+hybrid_ml_0.00015,wednesday,DoS Hulk,158468,158122,346,0.9978165938864629,121879.0,True
+hybrid_ml_0.00015,wednesday,DoS Slowhttptest,1740,1739,1,0.9994252873563219,1740.0,True
+hybrid_ml_0.00015,wednesday,DoS Slowloris,3859,3858,1,0.9997408655091993,3859.0,True
+hybrid_ml_0.00015,wednesday,Heartbleed,11,11,0,1.0,0.0,True
+hybrid_ml_0.00015,thursday,Infiltration,36,30,6,0.8333333333333334,28.0,True
+hybrid_ml_0.00015,thursday,Infiltration - Portscan,71767,71296,471,0.993437095043683,71767.0,True
+hybrid_ml_0.00015,thursday,Web Attack - Brute Force,73,72,1,0.9863013698630136,73.0,True
+hybrid_ml_0.00015,thursday,Web Attack - SQL Injection,13,10,3,0.7692307692307693,13.0,False
+hybrid_ml_0.00015,thursday,Web Attack - XSS,18,18,0,1.0,18.0,True
+hybrid_ml_0.00015,friday,Botnet,736,727,9,0.9877717391304348,736.0,True
+hybrid_ml_0.00015,friday,DDoS,95144,95144,0,1.0,95144.0,True
+hybrid_ml_0.00015,friday,Portscan,159066,159035,31,0.999805112343304,159066.0,True
+hybrid_ml_0.00035,tuesday,FTP-Patator,3972,3962,10,0.9974823766364552,3972.0,True
+hybrid_ml_0.00035,tuesday,SSH-Patator,2961,2950,11,0.9962850388382303,2961.0,True
+hybrid_ml_0.00035,wednesday,DoS GoldenEye,7567,7567,0,1.0,7567.0,True
+hybrid_ml_0.00035,wednesday,DoS Hulk,158468,158320,148,0.999066057500568,121879.0,True
+hybrid_ml_0.00035,wednesday,DoS Slowhttptest,1740,1739,1,0.9994252873563219,1740.0,True
+hybrid_ml_0.00035,wednesday,DoS Slowloris,3859,3859,0,1.0,3859.0,True
+hybrid_ml_0.00035,wednesday,Heartbleed,11,11,0,1.0,0.0,True
+hybrid_ml_0.00035,thursday,Infiltration,36,30,6,0.8333333333333334,28.0,True
+hybrid_ml_0.00035,thursday,Infiltration - Portscan,71767,71300,467,0.9934928309668789,71767.0,True
+hybrid_ml_0.00035,thursday,Web Attack - Brute Force,73,72,1,0.9863013698630136,73.0,True
+hybrid_ml_0.00035,thursday,Web Attack - SQL Injection,13,12,1,0.9230769230769231,13.0,True
+hybrid_ml_0.00035,thursday,Web Attack - XSS,18,18,0,1.0,18.0,True
+hybrid_ml_0.00035,friday,Botnet,736,730,6,0.9918478260869565,736.0,True
+hybrid_ml_0.00035,friday,DDoS,95144,95144,0,1.0,95144.0,True
+hybrid_ml_0.00035,friday,Portscan,159066,159041,25,0.9998428325349226,159066.0,True

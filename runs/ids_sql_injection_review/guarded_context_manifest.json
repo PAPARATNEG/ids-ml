@@ -1,0 +1,20 @@
+{
+  "parent_policy_sha256": "6a20dc51a2b3425fec82e49ee1f172a1a0a2419fbcc7295e04204f82fd51a9d3",
+  "probe": "Correlate completed, bidirectional web sessions with earlier general-model alerts to the same service; respect the v3 response rule",
+  "window_seconds": 300,
+  "sources": {
+    "data_sources/cicids2017_improved/monday.csv": "51fe5dc962626efb4ae70dce0303072fb780da0932822b651202ee9c2fbc1aff",
+    "data_sources/cicids2017_improved/tuesday.csv": "e2a0a5b631dfc6b455cc9f9a88b944110637d70a7f74171473925f76f38b6b0c",
+    "data_sources/cicids2017_improved/wednesday.csv": "bf46c5f3c792e8817381f724511229569606918eaf07ac986d7a2592b6341bc2",
+    "data_sources/cicids2017_improved/thursday.csv": "78a4d11eaf473d099e30e71ddb01e0f38218e844c0a9cdd36602145d674af482",
+    "data_sources/cicids2017_improved/friday.csv": "ebd499e6f23bd59f9cb81bec28178491b02b925fa5640a24215c9437d79482d0",
+    "runs/ids_botnet_inputs/hcrl_benign.csv": "0752cd0a6fd979b843bc884dbee9a6122934645a5fd717b4746af6a4d1bbcc5a",
+    "runs/ids_botnet_inputs/iot23_benign_75.csv": "9d96bfc3dfabb317e446ab45f3dd6bc438e8c618814348d060bfd8a6fb77fbf1",
+    "runs/ids_botnet_inputs/iot23_hajime_9_prefix_labelled.csv": "d9bc1e18115d4823cdc77add85fc15653a22a3ffe52c44bae8a58d853c635122",
+    "runs/ids_botnet_inputs/hcrl_ack_1_packet.csv": "c0d318f6a69e7161ac6d3dee96690d7440c57320902444082a92ebe79ea0f337",
+    "runs/ids_botnet_inputs/hcrl_ack_2_packet.csv": "4e41d464b1302d644aeb40bb671b384f951fc95dea0a706cb2ff1f55664693d0",
+    "runs/pcap_adaptation_inputs/mirai_ddos_http.csv": "aca9a0ad11d0379fa4a313711c72b967a823aebf5cc5171f5782acd4b64294cb",
+    "runs/pcap_adaptation_inputs/mirai_ddos_syn.csv": "9a433c5f571664db9645a6decaa029ca1d109df2d2aef51c5d0f3d0f8334b252"
+  },
+  "scope": "Historical development on the same SQL Injection episode. No independently labeled SQL Injection flows from a matching capture."
+}
